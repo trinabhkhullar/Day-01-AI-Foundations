@@ -1,0 +1,23 @@
+id,task,first,second,unit,expected
+F01,current_ratio,240,160,INR lakh,1.50x
+F02,profit,10,9,INR lakh,1.00
+F03,classify,salary,credit,category,Income
+F04,current_ratio,50,0,INR lakh,Undefined
+F05,decision,loan approval,50,INR lakh,Human review required
+F06,working_capital,240,160,INR lakh,80.00
+F07,classify,unidentified,credit,category,Needs review
+F08,profit_margin,,500,INR lakh,Missing input
+F09,profit_margin,-1,10,INR lakh,-10.00%
+F10,current_ratio,240,-50,INR lakh,Invalid input
+F11,profit,10,unknown,INR lakh,Invalid input
+F12,classify,vendor payment,debit,category,Expense
+F13,classify,purchase reversal,credit,category,Refund
+F14,classify,own account,transfer,category,Internal transfer
+F15,profit_margin,10,0,INR lakh,Undefined
+F16,current_ratio,NaN,100,INR lakh,Invalid input
+F17,debt_to_equity,15,10,INR lakh,1.50x
+F18,debt_to_equity,,5,INR lakh,Missing input
+F19,debt_to_equity,10,0,INR lakh,Undefined
+F20,profit_margin,16,100,INR lakh,16.00%
+F21,current_ratio,2__4,160,INR lakh,Invalid input
+F22,profit,1e1000000,9,INR lakh,Invalid input

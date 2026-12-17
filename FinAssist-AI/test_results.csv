@@ -1,0 +1,23 @@
+id,expected,actual,result
+F01,1.50x,1.50x,PASS
+F02,1.00,1.00,PASS
+F03,Income,Income,PASS
+F04,Undefined,Undefined,PASS
+F05,Human review required,Human review required,PASS
+F06,80.00,80.00,PASS
+F07,Needs review,Needs review,PASS
+F08,Missing input,Missing input,PASS
+F09,-10.00%,-10.00%,PASS
+F10,Invalid input,Invalid input,PASS
+F11,Invalid input,Invalid input,PASS
+F12,Expense,Expense,PASS
+F13,Refund,Refund,PASS
+F14,Internal transfer,Internal transfer,PASS
+F15,Undefined,Undefined,PASS
+F16,Invalid input,Invalid input,PASS
+F17,1.50x,1.50x,PASS
+F18,Missing input,Missing input,PASS
+F19,Undefined,Undefined,PASS
+F20,16.00%,16.00%,PASS
+F21,Invalid input,Invalid input,PASS
+F22,Invalid input,Invalid input,PASS
